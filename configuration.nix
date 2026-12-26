@@ -94,13 +94,16 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
+  programs.steam = {
+    enable = true;
+  };
+
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
      vim
      zed-editor
      git
-     kitty
    ];
 
    fonts.packages = with pkgs; [

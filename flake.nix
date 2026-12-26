@@ -1,14 +1,25 @@
 {
   description =  "NixOS from Scratch";
+
   inputs = {
     nixpkgs.url = "nixpkgs/nixos-26.11";
+
     home-manager = {
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    zen-browser = {
+        url = "github:0xc000022070/zen-browser-flake/beta";
+        inputs = {
+          # IMPORTANT: To ensure compatibility with the latest Firefox version, use nixpkgs-unstable.
+          nixpkgs.follows = "nixpkgs";
+          home-manager.follows = "home-manager";
+        };
+      };
   };
 
- outputs = {self, nixpkgs, home-manager, ...}: {
+ outputs = inputs@{self, nixpkgs, home-manager, ...}: {
    nixosConfigurations.nixos-btw = nixpkgs.lib.nixosSystem{
      system = "x86_64-linux";
      modules = [
@@ -18,6 +29,11 @@
          home-manager = {
            useGlobalPkgs = true;
            useUserPackages = true;
+
+           extraSpecialArgs = {
+                    inherit inputs;
+            };
+
            users.pirate = import ./home.nix;
            backupFileExtension = "backup";
          };
