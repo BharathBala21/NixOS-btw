@@ -9,6 +9,9 @@
       inputs.zen-browser.homeModules.beta
       # or inputs.zen-browser.homeModules.twilight
       # or inputs.zen-browser.homeModules.twilight-official
+
+      inputs.sonora.homeModules.default
+      inputs.nixcord.homeModules.nixcord
     ];
 
   programs.bash = {
@@ -48,11 +51,35 @@
   };
 
   programs.discord = {
-    enable = true;
+    enable = false;
   };
 
   programs.zen-browser = {
       enable = true;
       setAsDefaultBrowser = true;
     };
+
+
+    programs.sonora = {
+      enable = true;
+    };
+
+
+    programs.nixcord = {
+        enable = true;
+        discord.phoenix = {
+          enable = true;
+          clientMod = "sunbird";
+        };
+
+        # Optional: add Sunbird and its plugins
+        # discord.phoenix.clientMod = "sunbird";
+        config.plugins.sunbird = {
+          platform-indicators.enable = true;
+          preview-message.enable = true;
+          read-all.enable = true;
+          silent-typing.enable = true;
+        };
+      };
+
 }

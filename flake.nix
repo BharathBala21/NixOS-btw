@@ -17,6 +17,9 @@
           home-manager.follows = "home-manager";
         };
       };
+
+    nixcord.url = "github:Keyruu/nixcord/sunbird-rebase-external-launcher-patch";
+    sonora.url = "github:sonorahq/sonora/stable";
   };
 
  outputs = inputs@{self, nixpkgs, home-manager, ...}: {
