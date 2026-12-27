@@ -37,10 +37,19 @@
 
 
   services.xserver.enable = true;
+  services.power-profiles-daemon.enable = true;
+  services.upower.enable = true;
 
-  # Enable the KDE Plasma Desktop Environment.
-  services.displayManager.sddm.enable = true;
-  services.desktopManager.plasma6.enable = true;
+  services = {
+    desktopManager.plasma6.enable = true;
+    displayManager = {
+      sddm = {
+        enable = true;
+        wayland.enable = true;
+      };
+    };
+  };
+programs.hyprland.enable = true;
 
   # Configure keymap in X11
   services.xserver.xkb = {
@@ -89,6 +98,8 @@
      vim
      zed-editor
      git
+     yazi
+     hyprland
    ];
 
    fonts.packages = with pkgs; [
@@ -114,10 +125,12 @@
 nix.settings = {
   extra-substituters = [
     "https://sonora.cachix.org"
+    "https://noctalia.cachix.org"
   ];
 
   extra-trusted-public-keys = [
     "sonora.cachix.org-1:qbPeDsvZPbwUWHpQS5Oe0bjz5oHAVscHem+MCzwrc9Q="
+    "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
   ];
 };
 }

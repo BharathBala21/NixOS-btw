@@ -12,7 +12,10 @@
 
       inputs.sonora.homeModules.default
       inputs.nixcord.homeModules.nixcord
+      inputs.noctalia.homeModules.default
     ];
+
+
 
   programs.bash = {
     enable = true;
@@ -57,6 +60,25 @@
   programs.zen-browser = {
       enable = true;
       setAsDefaultBrowser = true;
+
+      policies = {
+         DontCheckDefaultBrowser = true;
+         DisableTelemetry = true;
+      };
+
+      profiles.default = {
+        mods = [
+          "a6335949-4465-4b71-926c-4a52d34bc9c0" #better find
+          "f7c71d9a-bce2-420f-ae44-a64bd92975ab" #better unloaded
+        ];
+        sine.enable = false;
+        settings = {
+          "zen.welcome-screen.seen" = true;
+
+        };
+
+      };
+
     };
 
 
@@ -72,8 +94,6 @@
           clientMod = "sunbird";
         };
 
-        # Optional: add Sunbird and its plugins
-        # discord.phoenix.clientMod = "sunbird";
         config.plugins.sunbird = {
           platform-indicators.enable = true;
           preview-message.enable = true;
@@ -91,6 +111,11 @@
           no-pending-count.enable = true;
           valid-user.enable = true;
         };
+      };
+
+      programs.noctalia = {
+            enable = true;
+            systemd.enable = true;
       };
 
 }
