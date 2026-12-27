@@ -100,6 +100,7 @@ programs.hyprland.enable = true;
      git
      yazi
      hyprland
+     hyprpicker
    ];
 
    fonts.packages = with pkgs; [

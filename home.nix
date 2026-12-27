@@ -5,7 +5,9 @@
   home.homeDirectory = "/home/pirate";
   home.stateVersion = "26.11";
 
-  xdg.configFile."hypr".source = ./modules/hyprland;
+  xdg.configFile."hypr".source =
+    config.lib.file.mkOutOfStoreSymlink
+      "/etc/nixos/modules/hyprland";
 
   imports = [
       inputs.zen-browser.homeModules.beta
@@ -15,6 +17,7 @@
       inputs.sonora.homeModules.default
       inputs.nixcord.homeModules.nixcord
       inputs.noctalia.homeModules.default
+      ./noctalia.nix
     ];
 
 
@@ -115,9 +118,6 @@
         };
       };
 
-      programs.noctalia = {
-            enable = true;
-            systemd.enable = true;
-      };
+
 
 }
