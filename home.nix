@@ -5,6 +5,8 @@
   home.homeDirectory = "/home/pirate";
   home.stateVersion = "26.11";
 
+  xdg.configFile."hypr".source = ./modules/hyprland;
+
   imports = [
       inputs.zen-browser.homeModules.beta
       # or inputs.zen-browser.homeModules.twilight
