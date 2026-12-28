@@ -41,11 +41,11 @@ hl.window_rule({
 })
 
 
-hl.window_rule({ match = { class = "zen" }, scrolling_width = 1})
+hl.window_rule({ match = { class = "zen-beta" }, scrolling_width = 1})
 
-hl.window_rule({ match = { class = "zen", title = "Settings" }, float = true })
+hl.window_rule({ match = { class = "zen-beta", title = "Settings" }, float = true })
 
-hl.window_rule({ match = { class = "zen", initial_title = "Little Zen" }, float = true })
+hl.window_rule({ match = { class = "zen-beta", initial_title = "Little Zen" }, float = true })
 
 hl.window_rule({match = {class = "dev.zed.Zed"}, scrolling_width = 0.7})
 

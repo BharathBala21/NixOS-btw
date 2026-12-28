@@ -55,6 +55,7 @@
     enable = true;
     settings = {
       shell = "fish";
+      include = "themes/noctalia.conf";
     };
   };
 
