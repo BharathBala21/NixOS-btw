@@ -1,9 +1,9 @@
 hl.config({
     general = {
-        gaps_in  = 0,
-        gaps_out = 0,
+        gaps_in  = 7,
+        gaps_out = 5,
 
-        border_size = 1,
+        border_size = 0,
 
         -- col = {
         --     active_border   = { colors = {"rgba(33ccffee)", "rgba(00ff99ee)"}, angle = 45 },
@@ -20,6 +20,10 @@ hl.config({
     misc = {
         force_default_wallpaper = 0,    -- Set to 0 or 1 to disable the anime mascot wallpapers
         disable_hyprland_logo   = true, -- If true disables the random hyprland logo / anime girl background. :(
+    },
+
+    cursor={
+        no_warps = true
     },
 
     layers = {

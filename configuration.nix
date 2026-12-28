@@ -88,6 +88,7 @@ programs.hyprland.enable = true;
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
+  programs.gpu-screen-recorder.enable = true;
 
   programs.steam = {
     enable = true;
@@ -101,6 +102,8 @@ programs.hyprland.enable = true;
      yazi
      hyprland
      hyprpicker
+     brightnessctl
+     mpv
    ];
 
    fonts.packages = with pkgs; [
