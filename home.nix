@@ -19,6 +19,7 @@
       inputs.noctalia.homeModules.default
       ./noctalia.nix
       ./fastfetch.nix
+      ./mpv.nix
     ];
 
 

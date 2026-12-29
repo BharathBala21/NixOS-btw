@@ -104,7 +104,6 @@ programs.hyprland.enable = true;
      hyprland
      hyprpicker
      brightnessctl
-     mpv
    ];
 
    fonts.packages = with pkgs; [
