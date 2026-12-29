@@ -18,6 +18,7 @@
       inputs.nixcord.homeModules.nixcord
       inputs.noctalia.homeModules.default
       ./noctalia.nix
+      ./fastfetch.nix
     ];
 
 
@@ -47,9 +48,7 @@
     '';
   };
 
-  programs.fastfetch = {
-    enable = true;
-  };
+
 
   programs.kitty = {
     enable = true;
@@ -59,6 +58,7 @@
       font_family = "Iosevka Nerd Font Mono";
       # bold_font = "Iosevka Nerd Font Mono Bold";
       font_size = "12";
+      remember_window_size = "no";
     };
   };
 
