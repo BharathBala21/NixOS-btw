@@ -1,4 +1,4 @@
-{inputs,pkgs, ... }:
+{ pkgs, ... }:
 
 {
   programs.noctalia = {
@@ -77,18 +77,16 @@
         directory = "/home/pirate/Pictures/Wallpapers";
       };
       plugins = {
-              enabled = [
-                "noctalia/screen_recorder"
-              ];
-              source = [
-                {
-                  name = "official";
-                  kind = "path";
-                  location = "${inputs.noctalia-plugins}";
-                  enabled = true;
-                }
-              ];
-            };
+        enabled = [
+          "noctalia/screen_recorder"
+          "fel/quill"
+        ];
+
+      };
+
+      plugin_settings."fel/quill" = {
+        git_history = true;
+      };
     };
   };
 }

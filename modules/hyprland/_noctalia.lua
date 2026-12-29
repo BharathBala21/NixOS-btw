@@ -4,6 +4,7 @@ local ipc = "noctalia msg "
 -- Core binds
 hl.bind(mainMod .. "+Space", hl.dsp.exec_cmd(ipc .. "panel-toggle launcher"))
 hl.bind(mainMod .. "+comma", hl.dsp.exec_cmd(ipc .. "settings-toggle"))
+hl.bind(mainMod .. "+Alt+N", hl.dsp.exec_cmd("noctalia msg panel-toggle fel/quill:panel"))
 hl.bind("ALT + Tab", hl.dsp.exec_cmd(ipc .. "window-switcher hold"))
 hl.bind("ALT + SHIFT + Tab", hl.dsp.exec_cmd(ipc .. "window-switcher hold reverse"))
 hl.bind(mainMod .. " +SHIFT + S", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
