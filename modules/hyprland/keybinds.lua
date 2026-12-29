@@ -1,5 +1,6 @@
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 local terminal    = "kitty"
+local filemanager = "luciole"
 
 
 
@@ -117,6 +118,7 @@ hl.bind(mainMod .. " + ALT + 9",hl.dsp.window.move({workspace = 9  }) )
 --application binds
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal,{float = true}))
+hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(filemanager,{float = true}))
 
 --hyprpicker
 hl.bind(mainMod .. " +SHIFT + C",hl.dsp.exec_cmd("hyprpicker -a"))
