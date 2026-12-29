@@ -21,6 +21,7 @@
 
   time.timeZone = "Asia/Kolkata";
 
+  boot.loader.systemd-boot.configurationLimit = 5;
   i18n.defaultLocale = "en_IN";
 
   i18n.extraLocaleSettings = {

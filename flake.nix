@@ -16,6 +16,10 @@
           url = "github:noctalia-dev/official-plugins";
           flake = false;
         };
+        noctalia-community-plugins = {
+              url = "github:noctalia-dev/community-plugins";
+              flake = false;
+            };
 
     zen-browser = {
         url = "github:0xc000022070/zen-browser-flake/beta";
