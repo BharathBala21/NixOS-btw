@@ -22,7 +22,7 @@
         };
       };
 
-    nixcord.url = "github:Keyruu/nixcord/sunbird-rebase-external-launcher-patch";
+    nixcord.url = "github:4evy/nixcord";
     sonora.url = "github:sonorahq/sonora/stable";
   };
 
