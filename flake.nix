@@ -2,10 +2,10 @@
   description =  "NixOS from Scratch";
 
   inputs = {
-    nixpkgs.url = "nixpkgs/nixos-26.11";
+    nixpkgs.url = "nixpkgs/nixos-unstable";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.11";
+      url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -24,6 +24,7 @@
 
     nixcord.url = "github:4evy/nixcord";
     sonora.url = "github:sonorahq/sonora/stable";
+    luciole.url = "github:noctalia-dev/luciole";
   };
 
  outputs = inputs@{self, nixpkgs, home-manager, ...}: {

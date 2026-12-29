@@ -17,10 +17,12 @@
       inputs.sonora.homeModules.default
       inputs.nixcord.homeModules.nixcord
       inputs.noctalia.homeModules.default
+      inputs.luciole.homeModules.default
       ./noctalia.nix
       ./fastfetch.nix
       ./mpv.nix
       ./nixcord.nix
+      ./luciole.nix
     ];
 
 
