@@ -71,6 +71,7 @@
                  "gtk3"
                  "gtk4"
                  "qt"
+                 "luciole"
           ];
           community_ids = [
             "zed"
