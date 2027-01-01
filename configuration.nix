@@ -51,6 +51,7 @@
     };
   };
 programs.hyprland.enable = true;
+programs.mango.enable = true;
 
   # Configure keymap in X11
   services.xserver.xkb = {
@@ -104,6 +105,7 @@ programs.hyprland.enable = true;
      hyprland
      hyprpicker
      brightnessctl
+     aria2
    ];
 
    fonts.packages = with pkgs; [

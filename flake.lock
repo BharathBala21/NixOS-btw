@@ -75,6 +75,26 @@
         "type": "github"
       }
     },
+    "mangobar": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798726597,
+        "narHash": "sha256-3FG9ipOVVGGIV9jVBdympdyhNWGNr+KCZAjY3BmNkkE=",
+        "owner": "mangowm",
+        "repo": "mangobar",
+        "rev": "ceddb6419dfc6ff18568b30870c73222b21ae87d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mangowm",
+        "repo": "mangobar",
+        "type": "github"
+      }
+    },
     "nix-darwin": {
       "inputs": {
         "nixpkgs": [
@@ -238,6 +258,7 @@
       "inputs": {
         "home-manager": "home-manager",
         "luciole": "luciole",
+        "mangobar": "mangobar",
         "nixcord": "nixcord",
         "nixpkgs": "nixpkgs_3",
         "noctalia": "noctalia",

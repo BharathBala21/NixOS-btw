@@ -1,7 +1,7 @@
 hl.config({
     general = {
-        gaps_in  = 7,
-        gaps_out = 5,
+        gaps_in  = {top=0,left=0,right=0,bottom=0},
+        gaps_out = 0,
 
         border_size = 0,
 
@@ -15,6 +15,12 @@ hl.config({
         allow_tearing = false,
 
         layout = "scrolling",
+    },
+
+    input = {
+        touchpad = {
+            natural_scroll = true
+        }
     },
 
     misc = {
