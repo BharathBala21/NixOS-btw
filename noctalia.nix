@@ -8,6 +8,7 @@
     extraPackages = [
           pkgs.gpu-screen-recorder
           pkgs.slurp
+          pkgs.jq
         ];
 
     settings = {
@@ -70,6 +71,12 @@
                  "gtk3"
                  "gtk4"
                  "qt"
+          ];
+          community_ids = [
+            "zed"
+            "sonora"
+            "zen-browser"
+            "starship"
           ];
         };
       };

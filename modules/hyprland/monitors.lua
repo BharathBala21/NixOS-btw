@@ -3,6 +3,6 @@ output = "",
 
 mode = "preferred",
 position = "0x0",
-scale = "1",
+scale = "1.2",
 
 })

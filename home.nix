@@ -9,7 +9,16 @@
     config.lib.file.mkOutOfStoreSymlink
       "/etc/nixos/modules/hyprland";
 
+  xdg.configFile."zen/default/chrome/noctalia-userChrome.css".source =
+    config.lib.file.mkOutOfStoreSymlink
+      "/home/pirate/.cache/noctalia/zen-browser/zen-userChrome.css";
+
+  xdg.configFile."zen/default/chrome/noctalia-userContent.css".source =
+    config.lib.file.mkOutOfStoreSymlink
+      "/home/pirate/.cache/noctalia/zen-browser/zen-userContent.css";
+
   imports = [
+      ./noctalia.nix
       inputs.zen-browser.homeModules.beta
       # or inputs.zen-browser.homeModules.twilight
       # or inputs.zen-browser.homeModules.twilight-official
@@ -18,7 +27,6 @@
       inputs.nixcord.homeModules.nixcord
       inputs.noctalia.homeModules.default
       inputs.luciole.homeModules.default
-      ./noctalia.nix
       ./fastfetch.nix
       ./mpv.nix
       ./nixcord.nix
@@ -49,6 +57,7 @@
     interactiveShellInit = ''
       fastfetch
       set fish_greeting ""
+      starship init fish | source
     '';
   };
 
@@ -84,8 +93,25 @@
         sine.enable = false;
         settings = {
           "zen.welcome-screen.seen" = true;
+          "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
 
         };
+
+        userChrome = ''
+          @import "noctalia-userChrome.css";
+
+          * {
+            border-radius: 0px !important;
+          }
+        '';
+
+        userContent = ''
+          @import "noctalia-userContent.css";
+
+          * {
+            border-radius: 0px !important;
+          }
+        '';
 
       };
 
@@ -94,6 +120,16 @@
 
     programs.sonora = {
       enable = true;
+      settings = {
+        appearance.theme = "noctalia";
+        appearance.rounding = "square";
+        player_bar.layout = "compact";
+        discord = {
+          presence = true;
+          sonora_button = false;
+          name = "title";
+        };
+      };
     };
 
 

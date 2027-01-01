@@ -51,7 +51,6 @@
     };
   };
 programs.hyprland.enable = true;
-programs.mango.enable = true;
 
   # Configure keymap in X11
   services.xserver.xkb = {
@@ -106,6 +105,7 @@ programs.mango.enable = true;
      hyprpicker
      brightnessctl
      aria2
+     starship
    ];
 
    fonts.packages = with pkgs; [
