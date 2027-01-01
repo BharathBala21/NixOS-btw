@@ -31,6 +31,7 @@
       ./mpv.nix
       ./nixcord.nix
       ./luciole.nix
+      ./yazi.nix
     ];
 
 

@@ -77,6 +77,7 @@
             "sonora"
             "zen-browser"
             "starship"
+            "yazi"
           ];
         };
       };

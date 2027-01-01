@@ -100,7 +100,6 @@ programs.hyprland.enable = true;
      vim
      zed-editor
      git
-     yazi
      hyprland
      hyprpicker
      brightnessctl
