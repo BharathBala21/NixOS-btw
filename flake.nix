@@ -24,14 +24,22 @@
 
     nixcord.url = "github:4evy/nixcord";
     sonora.url = "github:sonorahq/sonora/stable";
-    luciole.url = "github:noctalia-dev/luciole";
+
+    pollen = {
+        url = "github:noctalia-dev/pollen";
+        inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
  outputs = inputs@{self, nixpkgs, home-manager, ...}: {
    nixosConfigurations.nixos-btw = nixpkgs.lib.nixosSystem{
      system = "x86_64-linux";
+     specialArgs = {
+       inherit inputs;
+     };
      modules = [
        ./configuration.nix
+       ./pollen.nix
        home-manager.nixosModules.home-manager
        {
          home-manager = {

@@ -16,7 +16,7 @@
     inputs.sonora.homeModules.default
     inputs.nixcord.homeModules.nixcord
     inputs.noctalia.homeModules.default
-    inputs.luciole.homeModules.default
+    inputs.pollen.homeModules.default
 
     ./noctalia.nix
     ./luciole.nix
@@ -30,6 +30,7 @@
     ./mpv.nix
     ./yazi.nix
     ./zeditor.nix
+    ./pollen-home.nix
   ];
 
   programs.bash = {

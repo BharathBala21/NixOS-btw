@@ -9,6 +9,7 @@
 
   programs.luciole = {
     enable = true;
+    package = null; # NixOS already installs packages.luciole
     settings = {
       browser = {
         show_hidden = true;
