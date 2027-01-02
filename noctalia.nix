@@ -78,6 +78,7 @@
             "zen-browser"
             "starship"
             "yazi"
+            "eza"
           ];
         };
       };
