@@ -4,6 +4,14 @@
   programs.fish = {
     enable = true;
 
+    shellAliases = {
+      btw = "echo I use nixos, btw";
+      ls = "eza --icons";
+      ll = "eza -lah --icons";
+      la = "eza -a --icons";
+      tree = "eza --tree --icons";
+    };
+
     functions = {
       cc = ''
         if test (count $argv) -eq 0
@@ -23,15 +31,16 @@
     };
 
     interactiveShellInit = ''
+      set -g fish_greeting ""
       fastfetch
-      set fish_greeting ""
-      alias btw="echo I use nixos, btw"
+
       complete -c cc -f -a "(__fish_complete_directories ~/.config/)"
       complete -c cl -f -a "(__fish_complete_directories ~/.local/)"
     '';
   };
+
   programs.starship = {
-      enable = true;
-      enableFishIntegration = true;
-    };
+    enable = true;
+    enableFishIntegration = true;
+  };
 }

@@ -118,6 +118,7 @@ programs.hyprland.enable = true;
      aria2
      starship
      jq
+     eza
    ];
 
    fonts.packages = with pkgs; [
