@@ -108,6 +108,8 @@ programs.hyprland.enable = true;
 
 
 
+   environment.variables.EDITOR = "vim";
+
    environment.systemPackages = with pkgs; [
      vim
      hyprland
