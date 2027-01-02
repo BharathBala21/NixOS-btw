@@ -95,6 +95,18 @@ programs.hyprland.enable = true;
     enable = true;
   };
 
+  xdg.portal = {
+    enable = true;
+    # Add extraPortals if you want a fallback backend, e.g. pkgs.xdg-desktop-portal-gtk
+    config = {
+      hyprland = {
+        default = [ "hyprland" "gtk" ];
+        "org.freedesktop.impl.portal.FileChooser" = "luciole;gtk";
+      };
+    };
+  };
+
+
 
    environment.systemPackages = with pkgs; [
      vim

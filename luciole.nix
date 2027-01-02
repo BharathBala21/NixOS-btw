@@ -1,6 +1,12 @@
 { ... }:
 {
 
+  xdg.configFile."gtk-3.0/bookmarks".text = ''
+    file:///home/pirate/.config .config
+    file:///home/pirate/.local .local
+    file:///etc/nixos nixos
+  '';
+
   programs.luciole = {
     enable = true;
     settings = {
