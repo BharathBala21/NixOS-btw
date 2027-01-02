@@ -8,7 +8,6 @@
     extraPackages = [
           pkgs.gpu-screen-recorder
           pkgs.slurp
-          pkgs.jq
         ];
 
     settings = {

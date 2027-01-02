@@ -117,6 +117,7 @@ programs.hyprland.enable = true;
      brightnessctl
      aria2
      starship
+     jq
    ];
 
    fonts.packages = with pkgs; [
