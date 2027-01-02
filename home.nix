@@ -130,6 +130,9 @@
           sonora_button = false;
           name = "title";
         };
+        library = {
+          folders = ["/home/pirate/Music"];
+        };
       };
     };
 
