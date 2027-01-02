@@ -5,6 +5,31 @@
     package = null; # NixOS already installs packages.pollen-desktop
     # settings.audio.enable_sounds = false;
     settings = {
+      shell.font.monospace = "Iosevka Nerd Font Mono";
+
+      theme = {
+        source = "wallpaper";
+        wallpaper_scheme = "m3-content";
+        templates = {
+          builtin_ids = [
+            "calculator"
+            "gtk"
+            "qt"
+            "luciole"
+          ];
+          community_ids = [
+            "cava"
+            "kitty"
+            "sonora"
+            "yazi"
+            "zed"
+          ];
+          reload_approvals = [
+            ''kitty:{"kitty":{"process":"kitty","signal":"SIGUSR1"}}''
+          ];
+        };
+      };
+
       wallpaper = {
         directory = "/home/pirate/Pictures/Wallpapers";
       };

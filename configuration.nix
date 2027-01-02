@@ -117,6 +117,7 @@ programs.hyprland.enable = true;
      aria2
      jq
      eza
+     cava
    ];
 
    fonts.packages = with pkgs; [
