@@ -110,13 +110,10 @@ programs.hyprland.enable = true;
 
    environment.systemPackages = with pkgs; [
      vim
-     zed-editor
-     git
      hyprland
      hyprpicker
      brightnessctl
      aria2
-     starship
      jq
      eza
    ];

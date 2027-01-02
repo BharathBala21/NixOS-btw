@@ -29,6 +29,7 @@
     ./fastfetch.nix
     ./mpv.nix
     ./yazi.nix
+    ./zeditor.nix
   ];
 
   programs.bash = {
