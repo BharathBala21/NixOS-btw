@@ -12,5 +12,12 @@
         sort_by = "natural";
       };
     };
+
+    theme = {
+      flavor = {
+        dark = "pollen-theme";
+        light = "pollen-theme";
+      };
+    };
   };
 }

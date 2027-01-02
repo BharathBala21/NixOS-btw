@@ -36,7 +36,6 @@
     LC_TIME = "en_IN";
   };
 
-  services.gvfs.enable = true; #for luciole
   services.xserver.enable = true;
   services.power-profiles-daemon.enable = true;
   services.upower.enable = true;

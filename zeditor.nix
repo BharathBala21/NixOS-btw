@@ -5,7 +5,7 @@
       terminal = {
         shell.program = "fish";
       };
-      theme = "Noctalia Dark Transparent";
+      theme = "Pollen Dark Transparent";
       buffer_font_family = "Iosevka Nerd Font Mono";
     };
   };

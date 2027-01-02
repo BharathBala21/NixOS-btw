@@ -28,7 +28,6 @@ in
     packages.luciole
   ];
 
-  services.pipewire.enable = true;
   services.gvfs.enable = true; # Network folders and phones in Luciole
   services.udisks2.enable = true; # USB drives in Luciole
 }

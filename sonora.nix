@@ -4,7 +4,7 @@
   programs.sonora = {
     enable = true;
     settings = {
-      appearance.theme = "noctalia";
+      appearance.theme = "pollen-theme";
       appearance.rounding = "square";
       player_bar.layout = "compact";
       discord = {
