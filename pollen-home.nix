@@ -62,65 +62,22 @@
             thickness = 0.7599999904632568;
           };
         };
-
         default = {
-          auto_hide = "off";
-          auto_hide_delay_ms = 0;
-          auto_hide_reserve_space = false;
-          center = [
-            "clock"
-          ];
-          concave_edge_corners = true;
           enabled = true;
-          end = [
-            "tray"
-            "privacy"
-            "notifications"
-            "network"
-            "volume"
-            "battery"
-            "control-center"
-          ];
-          fit_content = false;
-          group = [ ];
-          hover_highlight = true;
-          layer = "top";
-          margin_edge = 0;
-          margin_ends = "5%";
-          margin_opposite_edge = 0;
-          padding = 14;
-          position = "top";
-          reserve_space = true;
-          scale = 1.0;
-          show_on_workspace_switch = true;
-          show_tooltip = true;
-          start = [
-            "workspaces"
-            "active_window"
-          ];
-          thickness = 34;
-          widget_spacing = 10;
-
-          empty_space = {
-            click_through = false;
-          };
-
-          font = {
-            italic = false;
-            scale = 1.0;
-            weight = 500;
-          };
-
-          widget_background = {
-            border_width = 1.0;
-            color = "surface_container";
-            enabled = false;
-            opacity = 1.0;
-            padding = 6.0;
-            thickness = 0.7599999904632568;
-          };
         };
       };
+    };
+  };
+
+  programs.umbriel = {
+    enable = true;
+    package = null; # NixOS already installs packages.umbriel
+    settings = {
+      include.files = [
+        "/run/current-system/sw/share/pollen-session/umbriel.toml"
+      ];
+
+      layout.mode = "dwindle";
     };
   };
 }
